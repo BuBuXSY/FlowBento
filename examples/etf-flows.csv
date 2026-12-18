@@ -1,0 +1,3 @@
+date,ticker,net_flow_usd,status,source_url
+2025-01-02,IBIT,-5000,preliminary,https://example.com/sample
+2025-01-01,IBIT,3000,final,https://example.com/sample

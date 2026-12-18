@@ -1,0 +1,4 @@
+{"schema_version": 1, "type": "ticker", "source": "OKX", "inst_id": "QQQ-USDT-SWAP", "ts_ms": 1735842480000, "last": "101", "open24h": "100", "volume_contracts_24h": "1234"}
+{"schema_version": 1, "type": "ticker", "source": "OKX", "inst_id": "QQQ-USDT-SWAP", "ts_ms": 1735842540000, "last": "102", "open24h": "100", "volume_contracts_24h": "1234"}
+{"schema_version": 1, "type": "ticker", "source": "OKX", "inst_id": "QQQ-USDT-SWAP", "ts_ms": 1735842660000, "last": "300", "open24h": "100", "volume_contracts_24h": "1234"}
+{"schema_version": 1, "type": "ticker", "source": "OKX", "inst_id": "NVDA-USDT-SWAP", "ts_ms": 1735842540000, "last": "99", "open24h": "100", "volume_contracts_24h": "1234"}
